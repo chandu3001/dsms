@@ -1,0 +1,21 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class Simulator extends Model
+{
+    use HasFactory;
+
+    protected $fillable  = [ 
+        'simulator_id',
+        'sex',
+        'brand',
+        'type',
+        'car_status',
+        'status',
+        'purpose'
+    ];
+}
